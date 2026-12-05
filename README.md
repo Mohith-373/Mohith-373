@@ -1,6 +1,6 @@
 # Hi, I'm Mohith 👋
 
-**MSc Data Science student at the University of Surrey** · BSc in Artificial Intelligence & Data Science
+**MSc Data Science student at the University of Surrey** · BSc in Artificial Intelligence & Data Science  
 I turn data into working tools in Python — alerting pipelines, machine learning models and REST APIs.
 
 📍 Guildford, UK &nbsp;·&nbsp; 🎯 Looking for a **Data Analyst / Data Science placement** in the UK
